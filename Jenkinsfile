@@ -3,15 +3,13 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building from GitHub'
-                bat 'dir'
+                bat 'python -m py_compile hello.py
             }
         }
         stage('Test') {
             steps {
-                echo 'Running tests again'
-            }
-        }
+                bat 'python hello.py'            }
+        }    
     }
 }
  
