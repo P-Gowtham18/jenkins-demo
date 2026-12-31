@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                bat 'python -m py_compile hello.py
+                bat 'python -m py_compile hello.py'
             }
         }
         stage('Test') {
