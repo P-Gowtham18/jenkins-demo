@@ -1,0 +1,23 @@
+pipeline
+{
+agent any 
+stages
+{
+stage('Bulid')
+{
+steps
+{ 
+ echo 'Building from GitHub'
+ bat dir
+ }
+ }
+ stage('Test')
+{ 
+ steps
+{ 
+ echo 'Running tests'
+ }
+ }
+ }
+ }
+ 
